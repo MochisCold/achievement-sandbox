@@ -14,3 +14,5 @@ Tier batch entry 3
 Tier batch entry 4
 
 Tier batch entry 5
+
+Tier batch entry 6
