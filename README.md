@@ -6,3 +6,5 @@ Pair Extraordinaire achievement walkthrough.
 
 Pair Extraordinaire retry walkthrough.
 Tier batch entry 1
+
+Tier batch entry 2
