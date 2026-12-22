@@ -8,3 +8,5 @@ Pair Extraordinaire retry walkthrough.
 Tier batch entry 1
 
 Tier batch entry 2
+
+Tier batch entry 3
